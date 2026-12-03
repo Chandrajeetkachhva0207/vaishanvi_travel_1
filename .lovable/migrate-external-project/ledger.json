@@ -1,0 +1,100 @@
+[
+  {
+    "capability": "code",
+    "source": "TanStack React 19 template, shared UI controls",
+    "outcome": "Complete frontend built on existing framework/UI foundations; all 11 content routes browser-verified",
+    "status": "verified",
+    "next_action": "Existing backend integration deferred by user scope"
+  },
+  {
+    "capability": "schema",
+    "source": "9-table SQL migration and duty RPCs",
+    "outcome": "preserve unchanged as source reference",
+    "status": "preserved",
+    "next_action": "Existing backend connection deferred per frontend-only request"
+  },
+  {
+    "capability": "records",
+    "source": "No exports bundled",
+    "outcome": "temporary frontend demo data only",
+    "status": "pending",
+    "next_action": "Connect existing records after frontend review"
+  },
+  {
+    "capability": "auth identities",
+    "source": "Generated authentication scaffolding; no user export or login screens",
+    "outcome": "do not alter existing authentication",
+    "status": "pending",
+    "next_action": "Existing login/session integration required"
+  },
+  {
+    "capability": "authorization",
+    "source": "SQL admin/assigned-driver policies",
+    "outcome": "preserve SQL; demo filtering is not security",
+    "status": "pending",
+    "next_action": "Verify with existing backend"
+  },
+  {
+    "capability": "uploaded file bytes",
+    "source": "No bundled uploads",
+    "outcome": "support receipt/signature files in memory",
+    "status": "pending",
+    "next_action": "Existing storage connection required"
+  },
+  {
+    "capability": "external providers",
+    "source": "No application integrations detected",
+    "outcome": "none added",
+    "status": "not_applicable",
+    "next_action": "None"
+  },
+  {
+    "capability": "public endpoints",
+    "source": "No application endpoints detected",
+    "outcome": "none changed",
+    "status": "not_applicable",
+    "next_action": "None"
+  },
+  {
+    "capability": "callbacks",
+    "source": "Auth scaffold only",
+    "outcome": "preserve source reference",
+    "status": "pending",
+    "next_action": "Existing authentication wiring"
+  },
+  {
+    "capability": "webhooks",
+    "source": "None detected",
+    "outcome": "none changed",
+    "status": "not_applicable",
+    "next_action": "None"
+  },
+  {
+    "capability": "schedules",
+    "source": "Cron helper only, no jobs detected",
+    "outcome": "none changed",
+    "status": "not_applicable",
+    "next_action": "None"
+  },
+  {
+    "capability": "secrets",
+    "source": "Source environment file excluded; no credentials imported",
+    "outcome": "frontend needs no secrets",
+    "status": "preserved",
+    "next_action": "Only existing backend public configuration when connecting"
+  },
+  {
+    "capability": "cutover",
+    "source": "Frontend-first request, no backend changes",
+    "outcome": "no cutover performed",
+    "status": "pending",
+    "next_action": "User-controlled production integration"
+  },
+  {
+    "capability": "verification",
+    "source": "No existing app test flows",
+    "outcome": "Unit rules, routes, full duty workflow, mouse/touch signatures, PDF content/image, print invocation/layout, CSV, CRUD, receipts, filters and mobile/tablet checks passed",
+    "status": "verified_frontend",
+    "next_action": "Live authenticated backend and native physical-device share-sheet checks remain outside this frontend preview"
+  }
+]
